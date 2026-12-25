@@ -16,7 +16,7 @@
   },
   "devDependencies": {
     "@babel/core": "^8.1.9",
-    "babel-preset-expo": "~59.0.4"
+    "babel-preset-expo": "~59.0.5"
   },
   "private": true,
   "overrides": {
